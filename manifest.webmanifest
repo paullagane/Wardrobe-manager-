@@ -1,15 +1,1 @@
-{
-  "name": "Wardrobe Manager",
-  "short_name": "Wardrobe",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#f5f5ef",
-  "theme_color": "#26352d",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name":"Wardrobe — Simple by Design","short_name":"Wardrobe","start_url":"./index.html","display":"standalone","background_color":"#f3f1e9","theme_color":"#f3f1e9","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
