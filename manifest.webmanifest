@@ -1,16 +1,15 @@
 {
-  "name": "Wardrobe \u2014 Simple by Design",
+  "name": "Wardrobe Manager",
   "short_name": "Wardrobe",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f3f2ec",
-  "theme_color": "#f3f2ec",
+  "background_color": "#f5f5ef",
+  "theme_color": "#26352d",
   "icons": [
     {
       "src": "icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "type": "image/svg+xml"
     }
   ]
 }
